@@ -1,0 +1,30 @@
+💡 Java Data Types – Automation Testing Interview Questions
+1. Core Concept Questions
+What is the difference between primitive and non-primitive data types in Java? Give one example of each from your Selenium framework.
+
+Why is String considered non-primitive in Java? How is it used in storing test data or locators?
+
+What is the default value of primitive data types like int, boolean, and double in Java, and how can it impact automation scripts?
+
+Why is boolean data type important in automation testing? Give a real test case example.
+
+How is double useful for storing values like prices, time durations, or performance metrics in test automation?
+
+2. Type Conversion / Casting
+What is the difference between implicit casting and explicit casting in Java? Give an automation testing example.
+
+You get "500" from a web page as a string. How will you convert it to an integer for validation in automation?
+
+A web page shows ₹1999.50 as a price. How will you store and compare it with an expected value in your test case?
+
+3. Scenario-Based
+How will you store a list of all links on a web page in Java? Which non-primitive data type will you use and why?
+
+A drop-down menu contains 10 options. How will you store and verify them in your automation test?
+
+How can you use a Map<String, String> to store and retrieve usernames and passwords for multiple test users?
+
+You have a pass/fail status for each test case. Which Java data type would you use to store it and why?
+
+
+***WebDriver is an interface in Selenium, and ChromeDriver is a class implementing it. driver is an object reference to an instance of ChromeDriver, allowing you to interact with the browser.

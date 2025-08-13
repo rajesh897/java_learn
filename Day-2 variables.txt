@@ -1,0 +1,25 @@
+1. Basic Level
+Declare variables of all primitive data types (byte, short, int, long, float, double, char, boolean) and print their default values.
+
+Write a program to swap two numbers using:
+
+a temporary variable
+
+without using a temporary variable.
+
+Store your name, age, and height in variables and print them in a single line.
+
+Write a program to calculate the area of a rectangle using variables.
+
+2. Intermediate Level
+Demonstrate the difference between local, instance, and static variables in one program.
+
+Write a program where you increment a counter variable every time a method is called.
+
+Show type casting:
+
+Implicit casting (widening)
+
+Explicit casting (narrowing)
+
+Store the marks of 5 students in variables, calculate total & average.

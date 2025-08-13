@@ -1,0 +1,103 @@
+Variables & Data Types
+
+Operators
+
+Conditional Statements (if, else, switch)
+
+Loops (for, while, do-while)
+
+Arrays
+
+Strings
+
+
+
+1️⃣ Java Fundamentals (Core Basics)
+You need these to write clean, bug-free automation scripts.
+
+Variables & Data Types (primitive & non-primitive)
+
+Operators (arithmetic, comparison, logical)
+
+Conditional Statements (if-else, switch)
+
+Loops (for, while, do-while, enhanced for loop)
+
+Arrays (single & multi-dimensional)
+
+Strings (String class methods & StringBuilder/StringBuffer)
+
+2️⃣ Object-Oriented Programming (OOP)
+Almost every framework uses OOP principles.
+
+Class & Objects
+
+Constructors (default, parameterized)
+
+Methods (with/without parameters, return types)
+
+Method Overloading vs Overriding
+
+this & super keywords
+
+Inheritance (single, multi-level, hierarchical)
+
+Polymorphism
+
+Encapsulation (getters & setters for test data security)
+
+Abstraction (abstract classes & interfaces)
+
+💡 Automation Link: Page Object Model (POM) uses classes, constructors, and encapsulation heavily.
+
+3️⃣ Collections Framework
+For handling multiple elements & dynamic data.
+
+List (ArrayList, LinkedList)
+
+Set (HashSet, LinkedHashSet)
+
+Map (HashMap, LinkedHashMap)
+
+Iterators & Enhanced for loops
+
+💡 Automation Link: Store multiple WebElements, manage dropdown options, store configuration values.
+
+4️⃣ Exception Handling
+Automation scripts fail if exceptions aren’t handled properly.
+
+try, catch, finally
+
+throw vs throws
+
+Common exceptions (NoSuchElementException, TimeoutException)
+
+5️⃣ File Handling & I/O
+Test data often comes from external files.
+
+Read & write text files
+
+Read & write Excel files (Apache POI)
+
+Properties file handling for configuration
+
+💡 Automation Link: Store locators, credentials, URLs in config files.
+
+6️⃣ Java Utility Features for Automation
+Static methods & variables (utility classes for waits, screenshots)
+
+Final keyword (constants, non-overridable methods)
+
+Date & Time API (for logging and reports)
+
+Wrapper Classes (Integer, Double, etc.)
+
+Varargs (for flexible method parameters)
+
+7️⃣ Java Streams & Lambda (Optional but Powerful)
+Helps in writing cleaner, shorter code for element filtering.
+
+java
+Copy
+Edit
+links.stream().filter(e -> !e.getText().isEmpty()).forEach(e -> System.out.println(e.getText()));
